@@ -1,0 +1,24 @@
+artifact_path: /kaggle/working/mlruns/1/models/m-dc9a1a75b295483799b89ba2145181b5/artifacts
+flavors:
+  python_function:
+    code: code
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.13.16
+  pytorch:
+    code: code
+    model_data: data
+    pytorch_version: 2.11.0+cu130
+mlflow_version: 3.18.2
+model_id: m-dc9a1a75b295483799b89ba2145181b5
+model_size_bytes: 10583241
+model_uuid: m-dc9a1a75b295483799b89ba2145181b5
+prompts: null
+run_id: fd8672d34cee4dac8ebfbb7b05a0f69c
+utc_time_created: '2026-12-20 13:29:40.789880'

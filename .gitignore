@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+not required/
+/data/
+*.parquet
+*.jsonl
+.env
+kaggle.json
+.DS_Store
+.vscode/
+.idea/

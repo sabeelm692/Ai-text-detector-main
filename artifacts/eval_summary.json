@@ -1,0 +1,170 @@
+{
+  "run_id": "fd8672d34cee4dac8ebfbb7b05a0f69c",
+  "config": {
+    "embed_dim": 128,
+    "num_filters": 128,
+    "kernel_size": 5,
+    "dropout": 0.2,
+    "lr": 0.002424883564305662,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "epochs": 16,
+    "patience": 4,
+    "min_epochs": 6,
+    "max_len": 256
+  },
+  "metrics": {
+    "best_epoch": 5.0,
+    "best_val_loss": 0.1966230906546116,
+    "best_val_f1": 0.9209213051823416,
+    "best_val_roc_auc": 0.9779314313616071,
+    "test_loss": 0.2197766710478006,
+    "test_accuracy": 0.9160235207644248,
+    "test_precision": 0.9499205087440381,
+    "test_recall": 0.878353546490261,
+    "test_f1": 0.912736299408058,
+    "test_roc_auc": 0.9723581314077382,
+    "test_pr_auc": 0.9744847184956461,
+    "unseen_accuracy": 0.8952380952380953,
+    "unseen_f1": 0.8738853503184714,
+    "unseen_roc_auc": 0.9587879560647734
+  },
+  "generator_accuracy": {
+    "Claude 3 Opus": {
+      "count": 27,
+      "accuracy": 0.8519
+    },
+    "Command R+": {
+      "count": 30,
+      "accuracy": 0.6
+    },
+    "GPT4 Omni": {
+      "count": 32,
+      "accuracy": 0.9062
+    },
+    "GPT4 Turbo 2024-04-09": {
+      "count": 30,
+      "accuracy": 0.9
+    },
+    "GigaChat Pro": {
+      "count": 30,
+      "accuracy": 0.7667
+    },
+    "Llama3 70B": {
+      "count": 24,
+      "accuracy": 0.75
+    },
+    "YandexGPT 3 Pro": {
+      "count": 29,
+      "accuracy": 0.7931
+    },
+    "ai_opus_casual": {
+      "count": 43,
+      "accuracy": 0.814
+    },
+    "ai_opus_std": {
+      "count": 36,
+      "accuracy": 0.6111
+    },
+    "ai_writer_v3": {
+      "count": 50,
+      "accuracy": 0.66
+    },
+    "ai_writer_v4": {
+      "count": 53,
+      "accuracy": 0.5849
+    },
+    "chatgpt-hc3": {
+      "count": 482,
+      "accuracy": 0.8133
+    },
+    "claude-opus-5": {
+      "count": 56,
+      "accuracy": 0.4643
+    },
+    "claude-sonnet-4.6": {
+      "count": 142,
+      "accuracy": 0.9859
+    },
+    "deepseek-reviews": {
+      "count": 251,
+      "accuracy": 0.9482
+    },
+    "deepseek-v4-flash-0731": {
+      "count": 229,
+      "accuracy": 0.8603
+    },
+    "gemini-2.5-flash": {
+      "count": 161,
+      "accuracy": 0.9193
+    },
+    "gemini-3.6-flash": {
+      "count": 217,
+      "accuracy": 0.9447
+    },
+    "gemini3-opus45-kimi": {
+      "count": 153,
+      "accuracy": 0.8693
+    },
+    "glm-reviews": {
+      "count": 356,
+      "accuracy": 0.8904
+    },
+    "human-essays": {
+      "count": 265,
+      "accuracy": 0.9321
+    },
+    "human-hc3": {
+      "count": 603,
+      "accuracy": 0.9652
+    },
+    "human-literature": {
+      "count": 60,
+      "accuracy": 1.0
+    },
+    "human-pmc-esl": {
+      "count": 60,
+      "accuracy": 0.9333
+    },
+    "human-rasbt": {
+      "count": 1486,
+      "accuracy": 0.9664
+    },
+    "human-reviews": {
+      "count": 307,
+      "accuracy": 0.9511
+    },
+    "human-reviews-glm": {
+      "count": 353,
+      "accuracy": 0.9433
+    },
+    "human-tweets": {
+      "count": 60,
+      "accuracy": 0.6333
+    },
+    "human-wiki-pre2022": {
+      "count": 60,
+      "accuracy": 0.9
+    },
+    "kimi-k2.5": {
+      "count": 71,
+      "accuracy": 0.7887
+    },
+    "luna-medium": {
+      "count": 129,
+      "accuracy": 0.9302
+    },
+    "moonshotai/kimi-k3": {
+      "count": 216,
+      "accuracy": 0.9352
+    },
+    "qwen3.6:35b": {
+      "count": 224,
+      "accuracy": 0.9821
+    },
+    "sol-medium": {
+      "count": 62,
+      "accuracy": 0.9194
+    }
+  }
+}
